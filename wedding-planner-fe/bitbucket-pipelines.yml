@@ -1,0 +1,61 @@
+pipelines:
+  branches:
+    master:
+      - step:
+          name: Setup Node.js
+          image: node:18
+          caches:
+            - node
+          script:
+            - yarn install
+            - yarn run build
+          services:
+            - docker
+      - step:
+          name: Deploy to Production
+          deployment: production
+          script:
+            - apt-get update
+            - apt-get install -y openssh-client
+            - mkdir -p ~/.ssh
+            - echo "$SSH_KEY" | tr -d '\r' > ~/.ssh/id_rsa
+            - chmod 600 ~/.ssh/id_rsa
+            - ssh-keyscan $HOST >> ~/.ssh/known_hosts
+            - ssh $USERNAME@$HOST '
+                cd /var/www/wedding-planner-fe-prod &&
+                git pull origin master &&
+                yarn install &&
+                yarn run build &&
+                pm2 restart wedding-planner-fe-prod'
+
+    dev:
+      - step:
+          name: Setup Node.js
+          image: node:18
+          caches:
+            - node
+          script:
+            - yarn install
+            - yarn run build
+          services:
+            - docker
+      - step:
+          name: Deploy to Development
+          deployment: development
+          script:
+            - apt-get update
+            - apt-get install -y openssh-client
+            - mkdir -p ~/.ssh
+            - echo "$SSH_KEY" | tr -d '\r' > ~/.ssh/id_rsa
+            - chmod 600 ~/.ssh/id_rsa
+            - ssh-keyscan $HOST >> ~/.ssh/known_hosts
+            - ssh $USERNAME@$HOST '
+                cd /var/www/wedding-planner-fe-prod &&
+                git pull origin dev &&
+                yarn install &&
+                yarn run build &&
+                pm2 restart wedding-planner-fe-dev'
+
+definitions:
+  caches:
+    node: yarn.lock

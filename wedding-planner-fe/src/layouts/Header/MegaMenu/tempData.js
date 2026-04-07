@@ -1,0 +1,95 @@
+export const data = [
+  {
+    heading: "Catering",
+    links: [
+      { label: "Buffet", href: "" },
+      { label: "Sit-down Meals", href: "" },
+      { label: "Live Counters", href: "" },
+      { label: "Custom Menus", href: "" },
+      { label: "Vegetarian", href: "" },
+      { label: "Non-Vegetarian", href: "" },
+      { label: "International Cuisine", href: "" },
+      { label: "Regional Specialties", href: "" },
+    ],
+  },
+  {
+    heading: "Decor",
+    links: [
+      { label: "Floral", href: "" },
+      { label: "Lighting", href: "" },
+      { label: "Table Decor", href: "" },
+      { label: "Stage Decor", href: "" },
+      { label: "Theme-Based Decor", href: "" },
+      { label: "Eco-Friendly Decor", href: "" },
+    ],
+  },
+  {
+    heading: "Photography & Videography",
+    links: [
+      { label: "Traditional Photography", href: "" },
+      { label: "Candid Photography", href: "" },
+      { label: "Cinematography", href: "" },
+      { label: "Drone Photography", href: "" },
+      { label: "Pre-Wedding Shoot", href: "" },
+      { label: "Post-Wedding Shoot", href: "" },
+      { label: "Wedding Films", href: "" },
+    ],
+  },
+  {
+    heading: "Music & Entertainment",
+    links: [
+      { label: "Live Bands", href: "" },
+      { label: "DJs", href: "" },
+      { label: "Dance Troupes", href: "" },
+      { label: "Singers", href: "" },
+      { label: "Instrumentalists", href: "" },
+      { label: "Celebrity Performances", href: "" },
+      { label: "Magic Shows", href: "" },
+      { label: "Stand-up Comedy", href: "" },
+    ],
+  },
+  {
+    heading: "Beauty & Attire",
+    links: [
+      { label: "Makeup Artists", href: "" },
+      { label: "Hairstylists", href: "" },
+      { label: "Mehendi Artists", href: "" },
+      { label: "Bridal Wear", href: "" },
+      { label: "Groom Wear", href: "" },
+      { label: "Jewelry", href: "" },
+      { label: "Custom Accessories", href: "" },
+    ],
+  },
+  {
+    heading: "Planning & Coordination",
+    links: [
+      { label: "Wedding Planners", href: "" },
+      { label: "Event Coordinators", href: "" },
+      { label: "Budget Management", href: "" },
+      { label: "Vendor Management", href: "" },
+      { label: "Day-of Coordination", href: "" },
+      { label: "Destination Wedding Planning", href: "" },
+    ],
+  },
+  {
+    heading: "Special Services",
+    links: [
+      { label: "Fireworks", href: "" },
+      { label: "Horse and Carriage", href: "" },
+      { label: "Vintage Car Rental", href: "" },
+      { label: "Guest Accommodations", href: "" },
+      { label: "Travel Arrangements", href: "" },
+      { label: "Wedding Insurance", href: "" },
+    ],
+  },
+  {
+    heading: "Invitations & Favors",
+    links: [
+      { label: "Custom Invitations", href: "" },
+      { label: "Digital Invitations", href: "" },
+      { label: "Gift Hampers", href: "" },
+      { label: "Personalized Gifts", href: "" },
+      { label: "Eco-Friendly Favors", href: "" },
+    ],
+  },
+];

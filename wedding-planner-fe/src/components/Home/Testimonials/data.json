@@ -1,0 +1,27 @@
+[
+  {
+    "imgUrl": "/assets/images/ig-1.jpg",
+    "postUrl": "https://www.instagram.com/p/C7i38sGPuIT",
+    "_id": 1
+  },
+  {
+    "imgUrl": "/assets/images/ig-2.jpg",
+    "postUrl": "https://www.instagram.com/p/C7d56jgIz_8",
+    "_id": 2
+  },
+  {
+    "imgUrl": "/assets/images/ig-3.jpg",
+    "postUrl": "https://www.instagram.com/p/C3Mu_Hov-BN",
+    "_id": 3
+  },
+  {
+    "imgUrl": "/assets/images/ig-4.jpg",
+    "postUrl": "https://www.instagram.com/p/C3A-HBnPZHj",
+    "_id": 4
+  },
+  {
+    "imgUrl": "/assets/images/ig-5.jpg",
+    "postUrl": "https://www.instagram.com/reel/C3NyZbqv_cm",
+    "_id": 5
+  }
+]

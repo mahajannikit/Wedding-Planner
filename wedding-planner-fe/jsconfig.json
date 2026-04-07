@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "jsx": "react",
+    "baseUrl": "./",
+    "paths": {
+      "@src/*": ["src/*"],
+      "@components/*": ["src/components/*"],
+      "@data/*": ["src/data/*"],
+      "@contexts/*": ["src/context/*"],
+      "@layouts/*": ["src/layouts/*"],
+      "@assets/*": ["src/assets/*"],
+      "@hooks/*": ["src/hooks/*"],
+      "@theme/*": ["src/theme/*"],
+      "@hocs/*": ["src/hocs/*"],
+      "@guards/*": ["src/guards/*"]
+    }
+  },
+  "include": ["next-env.d.ts", "**/*js", "**/*.jsx"]
+}

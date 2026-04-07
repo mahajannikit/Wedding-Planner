@@ -1,0 +1,37 @@
+module.exports = {
+  env: {
+    browser: true,
+    es2021: true,
+  },
+  extends: [
+    "eslint:recommended",
+    "next",
+    "plugin:react/recommended",
+    "airbnb",
+    "prettier",
+    "plugin:@tanstack/eslint-plugin-query/recommended",
+  ],
+  overrides: [],
+  parserOptions: {
+    ecmaVersion: "latest",
+    sourceType: "module",
+  },
+  plugins: ["react"],
+  settings: {},
+  rules: {
+    "@next/next/no-img-element": "off",
+    "react/react-in-jsx-scope": "off",
+    "react/prop-types": "off",
+    indent: ["error", 2],
+    quotes: [2, "double", { avoidEscape: true }],
+    "import/no-unresolved": "error",
+    "no-unused-vars": "error",
+    "no-undef": "error",
+    "react/jsx-props-no-spreading": "off",
+    "import/prefer-default-export": "off",
+    "react/no-unknown-property": ["error", { ignore: ["css"] }],
+    "import/no-cycle": "off",
+    "no-underscore-dangle": "off",
+    "react/jsx-key": "error",
+  },
+};

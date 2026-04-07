@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="246.755" height="98.268" viewBox="0 0 246.755 98.268">
+  <g id="Group_5140" data-name="Group 5140" transform="translate(-152 -9557)">
+    <g id="Rectangle_138" data-name="Rectangle 138" transform="translate(152 9571.042)" fill="none" stroke="#707070" stroke-width="1">
+      <rect width="243.417" height="81" stroke="none"/>
+      <rect x="0.5" y="0.5" width="242.417" height="80" fill="none"/>
+    </g>
+    <g id="Rectangle_139" data-name="Rectangle 139" transform="matrix(0.999, 0.035, -0.035, 0.999, 156.902, 9565.871)" fill="none" stroke="#707070" stroke-width="2">
+      <rect width="242" height="81" stroke="none"/>
+      <rect x="1" y="1" width="240" height="79" fill="none"/>
+    </g>
+    <text id="Company" transform="translate(164.416 9610)" font-size="49" font-family="SegoeUI, Segoe UI"><tspan x="0" y="0">Company</tspan></text>
+    <text id="Logo" transform="translate(226.415 9641)" font-size="39" font-family="SegoeUI, Segoe UI"><tspan x="0" y="0">Logo</tspan></text>
+  </g>
+</svg>

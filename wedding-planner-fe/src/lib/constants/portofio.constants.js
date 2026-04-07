@@ -1,0 +1,5 @@
+export const PORTFOLIO_TYPE = {
+  ALBUM: "ALBUM",
+  PHOTOS: "PHOTOS",
+  VIDEOS: "VIDEOS",
+};
